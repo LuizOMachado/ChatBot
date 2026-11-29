@@ -30,12 +30,12 @@ O principal desafio técnico atual é a **criação de um pipeline automatizado 
 
 As próximas etapas visam transformar este projeto em uma solução mais robusta, escalável e com uma experiência de usuário de alta qualidade.
 
--   [ ] **Módulo de Ingestão Automatizada de Dados**
+-    **Módulo de Ingestão Automatizada de Dados**
     -   **Descrição:** Desenvolver um script (ou *cron job*) que monitora fontes de dados (como um feed RSS de um blog), processa novos conteúdos (extração de texto, limpeza) e atualiza o banco de dados vetorial de forma incremental.
 
--   [ ] **Interface de Chat Moderna (*Single-Page Application*)**
+-    **Interface de Chat Moderna (*Single-Page Application*)**
     -   **Descrição:** Construir uma aplicação web dedicada para a interação com o chatbot utilizando um framework como **React** ou **Vue.js**.
     -   **Recursos Planejados:** Histórico de conversas navegável, indicadores de "digitando...", suporte para formatação de texto (Markdown) e um design limpo e profissional.
 
--   [ ] **Otimização da Busca Semântica**
+-    **Otimização da Busca Semântica**
     -   **Descrição:** Aprofundar a pesquisa em técnicas avançadas de ***chunking*** (divisão de texto). O objetivo é testar diferentes estratégias (ex: chunking recursivo, baseado em tokens) para melhorar a relevância dos trechos de texto recuperados pelo banco vetorial, resultando em respostas mais precisas.
