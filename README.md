@@ -1,10 +1,10 @@
-# 💡 Chatbot: Uma Jornada de Desenvolvimento
+# Chatbot: Uma Jornada de Desenvolvimento
 
 Esta seção serve como um diário de bordo do projeto, detalhando os aprendizados, os desafios em andamento e a visão para o futuro.
 
 ---
 
-## 🧠 Lições Aprendidas
+## Lições Aprendidas
 
 A construção deste chatbot foi uma experiência rica em aprendizados práticos sobre a implementação de sistemas de IA conversacional.
 
@@ -16,7 +16,7 @@ A construção deste chatbot foi uma experiência rica em aprendizados práticos
 
 ---
 
-## 🚧 Desafio em Foco: Atualização Contínua da Base de Conhecimento
+##  Desafio em Foco: Atualização Contínua da Base de Conhecimento
 
 O principal desafio técnico atual é a **criação de um pipeline automatizado para a ingestão de conhecimento**.
 
@@ -26,7 +26,7 @@ O principal desafio técnico atual é a **criação de um pipeline automatizado 
 
 ---
 
-## 🗺️ Roadmap de Evolução
+## Roadmap de Evolução
 
 As próximas etapas visam transformar este projeto em uma solução mais robusta, escalável e com uma experiência de usuário de alta qualidade.
 
